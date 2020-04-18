@@ -1,15 +1,21 @@
 # Welcome to the error codes wiki!
+
 Here you can find all the errors that may appear and a nice explaination of every single one of them.
 
-
-The syntax for error codes is the following: Sector + "x" + Error code (e.g. sector 2 error code 13 -> 2x13)
+### The syntax for error codes is the following: Sector + "x" + Error code (e.g. sector 2 error code 13 -> 2x13)
 
 ## Init errors (sector 1)
+
+***
+
 * `Error code 01` -> the GPS permission wasn't granted to the app.
 * `Error code 02` -> The Bluetooth permission wasn't granted to the app.
 * `Error code 03` -> There has been an unknown error while setting up the permissions, this should never happen.
 
 ## Bluetooth errors  (sector 2)
+
+***
+
 * `Error code 01` -> the connection was unexpectedly closed by the cat, and reading the inputstream threw and exception.
 <br/> _You can enable the debug mode in options fragment to get spectific information inside the disconnection notice._
 * `Error code 02` -> the discovery was cancelled while the cat was connected (which shouldn't have been started in the first place).
@@ -30,15 +36,24 @@ The syntax for error codes is the following: Sector + "x" + Error code (e.g. sec
 * `Error code 13` -> we couldn't write in the output stream or flush it. More information is provided alongside with the error message.
 
 ## Graphical errors (sector 3)
+
+***
+
 * `Error code 01` -> we weren't able to get the drawable and apply it to the connection buttons.
 * `Error code 02` -> we weren't able to remove the softkeyboard from the screen.
 
 ## Settings error (sector 4)
+
+***
+
 * `Error code 01` -> system preferences (the tunnel we use to get all the settings) are null.
 * `Error code 02` -> there was an error while writing a value to the system preferences.
 * `Error code 03` -> there was an error while reading a value from the system preferences.
 
 ## Generic errors (sector 5)
+
+***
+
 * `Error code 01` -> we couldn't get the current context, no further information.
 * `Error code 02` -> while starting the pitch roll timer, another one already existed.
 * `Error code 03` -> while stopping al the motor movement threads, one of the was null.
