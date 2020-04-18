@@ -2,19 +2,19 @@
 
 This wiki is divided into various pages:
 <ul>
-<li>Home</li>
+<li><h2>Home:</h2></li>
 <ul>
 <li><a href="https://github.com/MakerStation/FabCatApp/wiki/Home-page">Home</a></li>
 </ul>
-<li>Connectivity</li>
+<li><h2>Connectivity:</h2></li>
 <ul>
 <li><a href="https://github.com/MakerStation/FabCatApp/wiki/Connections">Connections</a></li>
 </ul>
-<li>Settings</li>
+<li><h2>Settings:</h2></li>
 <ul>
 <li><a href="https://github.com/MakerStation/FabCatApp/wiki/Settings">Settings</a></li>
 </ul>
-<li>Cat</li>
+<li><h2>Cat:</h2></li>
 <ul>
 <li><a href="https://github.com/MakerStation/FabCatApp/wiki/Motors">Motors</a></li>
 <li><a href="https://github.com/MakerStation/FabCatApp/wiki/Positions">Positions</a></li>
