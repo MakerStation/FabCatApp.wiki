@@ -3,7 +3,7 @@
 Here you can find all the errors that may appear and a nice explaination of every single one of them.
 
 ### The syntax for error codes is the following: Sector + "x" + Error code 
-<br/>(e.g. sector 2 error code 13 -> 2x13)
+### (e.g. sector 2 error code 13 -> 2x13)
 
 ## Init errors (sector 1)
 
