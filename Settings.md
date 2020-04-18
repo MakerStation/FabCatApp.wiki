@@ -9,7 +9,7 @@
 
 ***
 
-##Default values:
+## Default values:
 * `Delay pitch roll` -> 1000ms
 * `Bluetooth discovery countdown` -> 5s
 * `Debug` -> OFF
