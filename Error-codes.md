@@ -35,6 +35,7 @@ Here you can find all the errors that may appear and a nice explanation of every
 * `Error code 2x11` -> we weren't able to close the client socket.
 * `Error code 2x12` -> the Bluetooth socket turned out to be null (most likely). More information is provided alongside with the error message.
 * `Error code 2x13` -> we couldn't write in the output stream or flush it. More information is provided alongside with the error message.
+* `Error code 2x14` -> the connection was unexpectedly closed, but the exception is null.
 
 ## Graphical errors (sector 3)
 
