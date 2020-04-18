@@ -1,5 +1,5 @@
 # In this page, you can do some actions relative to the cat settings.
-`Delay pitch roll (ms)` -> Is the time in milliseconds between two pitch and roll values updates, a visible in <a href="https://github.com/MakerStation/FabCatApp/wiki/Functions">Functions</a> page
+`Delay pitch roll (ms)` -> Is the time in milliseconds between two pitch and roll values updates, visible in <a href="https://github.com/MakerStation/FabCatApp/wiki/Functions">Functions</a> page
 <br>
 `Bluetooth discovery countdown (s)` -> The duration of the Bluetooth discovery in <a href="https://github.com/MakerStation/FabCatApp/wiki/Connections">Connections</a> page
 <br>
