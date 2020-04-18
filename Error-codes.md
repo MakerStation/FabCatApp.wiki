@@ -1,6 +1,6 @@
 # Welcome to the error codes wiki!
 
-Here you can find all the errors that may appear and a nice explaination of every single one of them.
+Here you can find all the errors that may appear and a nice explanation of every single one of them.
 
 ### The syntax for error codes is the following: Sector + "x" + Error code 
 ### (e.g. sector 2 error code 13 -> 2x13)
@@ -17,13 +17,13 @@ Here you can find all the errors that may appear and a nice explaination of ever
 
 ***
 
-* `Error code 01` -> the connection was unexpectedly closed by the cat, and reading the inputstream threw and exception.
-<br/> _You can enable the debug mode in options fragment to get spectific information inside the disconnection notice._
+* `Error code 01` -> the connection was unexpectedly closed by the cat, and reading the input stream threw and exception.
+<br/> _You can enable the debug mode in options fragment to get specific information inside the disconnection notice._
 * `Error code 02` -> the discovery was cancelled while the cat was connected (which shouldn't have been started in the first place).
 * `Error code 03` -> the device doesn't support Bluetooth, or android failed to provide an adapter, which will mostly like mean it doesn't have one.
 * `Error code 04` -> there was an error while registering a broadcast receiver or while setting up the discovery.
 <br/> _Further information can be found alongside with the error message._
-* `Error code 05` -> the android API that allows us to get an adapter has trown an exception, or there was an error while requesting the user to turn Bluetooth on.
+* `Error code 05` -> the android API that allows us to get an adapter has thrown an exception, or there was an error while requesting the user to turn Bluetooth on.
 <br/> _Further information can be found alongside with the error message._
 * `Error code 06` -> while cancelling the discovery, the Bluetooth adapter turned out to be null.
 * `Error code 07` -> while cancelling the discovery, the countdown timer turned out to be null.
@@ -33,7 +33,7 @@ Here you can find all the errors that may appear and a nice explaination of ever
 <br/> _You can get further information by enabling debug mode._
 * `Error code 10` -> the connection failed. The specific cause is provided alongside with the error message.
 * `Error code 11` -> we weren't able to close the client socket.
-* `Error code 12` -> the bluetooth socket turned out to be null (most likely). More information is provided alongside with the error message.
+* `Error code 12` -> the Bluetooth socket turned out to be null (most likely). More information is provided alongside with the error message.
 * `Error code 13` -> we couldn't write in the output stream or flush it. More information is provided alongside with the error message.
 
 ## Graphical errors (sector 3)
@@ -57,4 +57,4 @@ Here you can find all the errors that may appear and a nice explaination of ever
 
 * `Error code 01` -> we couldn't get the current context, no further information.
 * `Error code 02` -> while starting the pitch roll timer, another one already existed.
-* `Error code 03` -> while stopping al the motor movement threads, one of the was null.
+* `Error code 03` -> while stopping al the motor movement threads, one of them was null.
