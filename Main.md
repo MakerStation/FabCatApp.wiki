@@ -4,7 +4,7 @@ This wiki is divided into various pages:
 <ul>
 <li>Home</li>
 <ul>
-<li><a href="https://github.com/MakerStation/FabCatApp/wiki/Home">Home</a></li>
+<li><a href="https://github.com/MakerStation/FabCatApp/wiki/Home-page">Home</a></li>
 </ul>
 <li>Connectivity</li>
 <ul>
