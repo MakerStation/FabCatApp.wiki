@@ -20,5 +20,5 @@ This wiki is divided into various pages:
 <li><a href="https://github.com/MakerStation/FabCatApp/wiki/Positions">Positions</a></li>
 <li><a href="https://github.com/MakerStation/FabCatApp/wiki/Functions">Functions</a></li>
 </ul>
-</ul>
 <li><a href="https://github.com/MakerStation/FabCatApp/wiki/Error-codes">Error codes</a></li>
+</ul>
