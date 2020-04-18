@@ -8,7 +8,7 @@ This wiki is divided into various pages:
 </ul>
 <li>Connectivity</li>
 <ul>
-<li><a href="https://github.com/MakerStation/FabCatApp/wiki/Connection">Connection</a></li>
+<li><a href="https://github.com/MakerStation/FabCatApp/wiki/Connections">Connections</a></li>
 </ul>
 <li>Settings</li>
 <ul>
