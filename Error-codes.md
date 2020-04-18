@@ -43,6 +43,7 @@ Here you can find all the errors that may appear and a nice explanation of every
 
 * `Error code 3x01` -> we weren't able to get the drawable and apply it to the connection buttons.
 * `Error code 3x02` -> we weren't able to remove the softkeyboard from the screen.
+* `Error code 3x03` -> we weren't able to get the alert dialog window.
 
 ## Settings error (sector 4)
 
