@@ -6,3 +6,11 @@
 `Debug` -> Enables debug mode, in wich mode error display more details and, in some cases, the error stack trace.
 <br>
 `Dark theme` -> Enables dark theme for the app.
+
+***
+
+##Default values:
+* `Delay pitch roll` -> 1000ms
+* `Bluetooth discovery countdown` -> 5s
+* `Debug` -> OFF
+* `Dark Theme` -> OFF
