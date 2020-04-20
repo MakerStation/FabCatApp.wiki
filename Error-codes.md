@@ -37,7 +37,7 @@ Here you can find all the errors that may appear and a nice explanation of every
 * `Error code 2x13` -> we couldn't write in the output stream or flush it. More information is provided alongside with the error message.
 * `Error code 2x14` -> the connection was unexpectedly closed, but the exception is null.
 * `Error code 2x15` -> the Bluetooth is required in order to connect to the cat.
-* `Error code 2x16` -> there was an error while receiving answers from a request, no restart s needed.
+* `Error code 2x16` -> there was an error while receiving answers from a request, no restart is needed.
 
 ## Graphical errors (sector 3)
 
