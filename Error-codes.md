@@ -22,7 +22,7 @@ Here you can find all the errors that may appear and a nice explanation of every
 * `Error code 2x02` -> the discovery was cancelled while the cat was connected (which shouldn't have been started in the first place).
 * `Error code 2x03` -> the device doesn't support Bluetooth, or android failed to provide an adapter, which will mostly like mean it doesn't have one.
 * `Error code 2x04` -> there was an error while registering a broadcast receiver or while setting up the discovery.
-<br/> _Further information can be found alongside with the error message, by enabling debug in option page._
+<br/> _Further information can be found alongside with the error message by enabling debug._
 * `Error code 2x05` -> the android API that allows us to get an adapter has thrown an exception, or there was an error while requesting the user to turn Bluetooth on.
 <br/> _Further information can be found alongside with the error message._
 * `Error code 2x06` -> while cancelling the discovery, the Bluetooth adapter turned out to be null.
